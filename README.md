@@ -493,7 +493,7 @@ A factory reset also removes the module and the `/data` backup, so keep the
 
 ## License
 
-GPL-3.0. See [LICENSE](LICENSE).
+PPL. See [LICENSE](LICENSE).
 
 ---
 
