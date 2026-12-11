@@ -65,7 +65,7 @@ IS_MODULE=0
 ui_print ""
 ui_print "======================================="
 ui_print "  MOSS - My Own Splash Screen"
-ui_print "  by sofikuw"
+ui_print "  by Peakism"
 ui_print "======================================="
 ui_print ""
 

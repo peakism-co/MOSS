@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sofikuw.github.io/MOSS/sitemap.xml
+Sitemap: https://peakism-co.github.io/MOSS/sitemap.xml

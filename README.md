@@ -1,6 +1,6 @@
 # MOSS – My Own Splash Screen
 
-**by sofikuw**
+**by Peakism**
 
 Change the Samsung boot splash, charging screen, download-mode screen and
 other pre-boot images by writing your own `up_param.bin` to the `up_param`
@@ -487,7 +487,7 @@ A factory reset also removes the module and the `/data` backup, so keep the
 
 - Inspired by the **Oh My Font** Magisk module approach
 - `up_param` format first introduced on the Samsung Galaxy S6 (April 2015)
-- Module by **sofikuw**
+- Module by **Peakism**
 
 ---
 
