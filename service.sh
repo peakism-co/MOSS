@@ -1,4 +1,7 @@
 #!/system/bin/sh
+# SPDX-FileCopyrightText: 2026 Peakism
+# SPDX-License-Identifier: GPL-3.0-only
+
 # Safety net for devices where up_param is not ready at post-fs-data time.
 
 MODDIR="${0%/*}"

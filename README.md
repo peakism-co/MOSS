@@ -493,7 +493,15 @@ A factory reset also removes the module and the `/data` backup, so keep the
 
 ## License
 
-PPL. See [LICENSE](LICENSE).
+Copyright (C) 2026 Peakism.
+
+MOSS is free software: you can redistribute it and/or modify it under the terms
+of the **GNU General Public License, version 3** as published by the Free
+Software Foundation — see [LICENSE](LICENSE).
+
+MOSS is distributed in the hope that it will be useful, but **without any
+warranty**; without even the implied warranty of merchantability or fitness for
+a particular purpose.
 
 ---
 

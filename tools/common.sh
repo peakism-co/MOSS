@@ -1,4 +1,7 @@
 #!/system/bin/sh
+# SPDX-FileCopyrightText: 2026 Peakism
+# SPDX-License-Identifier: GPL-3.0-only
+
 # Shared helpers for MOSS. Sourced by customize.sh and the boot scripts.
 
 moss_is_mounted() {

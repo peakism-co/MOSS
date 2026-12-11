@@ -1,4 +1,7 @@
 #!/system/bin/sh
+# SPDX-FileCopyrightText: 2026 Peakism
+# SPDX-License-Identifier: GPL-3.0-only
+
 # MOSS install logic. Sourced by update-binary after extraction.
 
 if [ -z "${MODPATH:-}" ]; then

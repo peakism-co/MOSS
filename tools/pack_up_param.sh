@@ -1,4 +1,7 @@
 #!/system/bin/sh
+# SPDX-FileCopyrightText: 2026 Peakism
+# SPDX-License-Identifier: GPL-3.0-only
+
 # Packs JPEG images into an uncompressed tar archive accepted as up_param.bin.
 
 usage() {

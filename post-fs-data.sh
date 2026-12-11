@@ -1,4 +1,7 @@
 #!/system/bin/sh
+# SPDX-FileCopyrightText: 2026 Peakism
+# SPDX-License-Identifier: GPL-3.0-only
+
 # Re-applies the custom splash early in boot when the partition differs.
 
 MODDIR="${0%/*}"
